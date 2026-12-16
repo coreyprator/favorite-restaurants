@@ -207,6 +207,24 @@
     "notes": "Mon-Thu 11:00 am–3:00 pm / 5:00 pm–10:00 pm; Fri: 11 am–3 pm / 5 pm–11 pm; Sat: 11 am–11 pm; Sun: 11 am–10 pm"
   },
   {
+    "name": "BCN Taste & Tradition",
+    "city": "Houston",
+    "area": "Montrose",
+    "address": "4210 Roseland St, Houston, TX 77006",
+    "mapUrl": "https://maps.google.com/?q=4210+Roseland+St+Houston+TX",
+    "websiteUrl": "https://bcnhouston.com/",
+    "notes": "Michelin-starred Spanish; Mon-Thu dinner only, 5:00-8:30 PM; reservations a must"
+  },
+  {
+    "name": "Brasserie 19",
+    "city": "Houston",
+    "area": "River Oaks",
+    "address": "1962 W Gray St, Houston, TX 77019",
+    "mapUrl": "https://maps.google.com/?q=1962+W+Gray+St+Houston+TX",
+    "websiteUrl": "https://www.brasserie19.com/",
+    "notes": "French brasserie, across W Gray from Epicure Café"
+  },
+  {
     "name": "Bistrot Leo",
     "city": "Paris",
     "area": "2nd arrondissement",
